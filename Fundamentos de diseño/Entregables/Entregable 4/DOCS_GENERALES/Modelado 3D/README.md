@@ -5,6 +5,14 @@ El anexo reúne las vistas frontal, lateral izquierda, superior e isométrica de
 - [Anexo de modelado 3D y fabricación en PDF](FoodScan_Modelado_3D_y_fabricacion.pdf)
 - [Ensamble integrado en STEP](../../../../../Proyecto/M%C3%B3dulo%20Mec%C3%A1nico/Onshape/Ensamble/FoodScan_Ensamble_final.step) y [planos completos de la revisión mecánica](../../../../../Proyecto/M%C3%B3dulo%20Mec%C3%A1nico/Onshape/Planos/FoodScan_Planos_acotados_final.pdf)
 
+## Vistas del ensamble
+
+- [Vista frontal](Vistas%20del%20ensamble/FoodScan_Vista_frontal.jpeg)
+- [Vista superior](Vistas%20del%20ensamble/FoodScan_Vista_superior.jpeg)
+- [Perspectiva frontal](Vistas%20del%20ensamble/FoodScan_Perspectiva_frontal.jpeg)
+- [Perspectiva posterior](Vistas%20del%20ensamble/FoodScan_Perspectiva_posterior.jpeg)
+- [Vista interior](Vistas%20del%20ensamble/FoodScan_Vista_interior.jpeg)
+
 ## Corte láser
 
 | Material y piezas | Perfil DXF | Distribución en PDF a escala 1:1 |
