@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<title>Diagrama de bloques de FoodScan</title>
+<rect width="1200" height="850" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="39" fill="#435C56" font-size="13" font-weight="400" text-anchor="start">UNIVERSIDAD PERUANA CAYETANO HEREDIA  /  FUNDAMENTOS DE DISEÑO  /  EQUIPO 10</text>
+<text x="44" y="82" fill="#152E2A" font-size="35" font-weight="700" text-anchor="start">Diagrama de bloques del prototipo FoodScan</text>
+<text x="45" y="109" fill="#435C56" font-size="16" font-weight="400" text-anchor="start">Concepto C · Caja integrada con pesaje, cámara cenital y aplicación web</text>
+<rect x="32" y="134" width="1136" height="241" rx="11" fill="#FFFCF9" stroke="#E9D6C9" stroke-width="1.2"/>
+<text x="48" y="160" fill="#8D482D" font-size="14" font-weight="700" text-anchor="start">ALIMENTACIÓN</text>
+<rect x="48" y="181" width="139" height="71" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="117.5" y="207" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">Fuente externa</text>
+<text x="117.5" y="228" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">12 V CC</text>
+<rect x="251" y="181" width="166" height="71" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="334.0" y="207" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">Entrada protegida</text>
+<text x="334.0" y="228" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Fusible e interruptor</text>
+<rect x="488" y="181" width="113" height="71" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="544.5" y="207" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">Bus de 12 V</text>
+<text x="544.5" y="228" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Distribución</text>
+<rect x="669" y="181" width="155" height="71" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="746.5" y="207" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">Convertidor</text>
+<text x="746.5" y="228" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Buck de 12 V a 5 V</text>
+<rect x="903" y="181" width="244" height="71" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="1025.0" y="207" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">Riel común de 5 V</text>
+<text x="1025.0" y="228" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">ESP32-S3 y ESP32-CAM</text>
+<polyline points="187,216 251,216" fill="none" stroke="#8D482D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="251.00,216.00 240.83,220.18 240.83,211.82" fill="#8D482D"/>
+<text x="219" y="203" fill="#8D482D" font-size="12.5" font-weight="400" text-anchor="middle">12 V</text>
+<polyline points="417,216 488,216" fill="none" stroke="#8D482D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="488.00,216.00 477.83,220.18 477.83,211.82" fill="#8D482D"/>
+<text x="452" y="203" fill="#8D482D" font-size="12.5" font-weight="400" text-anchor="middle">12 V CC</text>
+<polyline points="601,216 669,216" fill="none" stroke="#8D482D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="669.00,216.00 658.83,220.18 658.83,211.82" fill="#8D482D"/>
+<text x="635" y="203" fill="#8D482D" font-size="12.5" font-weight="400" text-anchor="middle">12 V</text>
+<polyline points="824,216 903,216" fill="none" stroke="#8D482D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="903.00,216.00 892.83,220.18 892.83,211.82" fill="#8D482D"/>
+<text x="863" y="203" fill="#8D482D" font-size="12.5" font-weight="400" text-anchor="middle">5 V</text>
+<rect x="453" y="284" width="185" height="67" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="545.5" y="310" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">Tiras LED</text>
+<text x="545.5" y="331" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Iluminación de 12 V</text>
+<rect x="903" y="284" width="244" height="67" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="1025.0" y="310" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">3,3 V desde la ESP32-S3</text>
+<text x="1025.0" y="331" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Alimentación del HX711 y OLED</text>
+<polyline points="545,252 545,284" fill="none" stroke="#8D482D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="545.00,284.00 540.82,273.83 549.18,273.83" fill="#8D482D"/>
+<text x="572" y="274" fill="#8D482D" font-size="12.5" font-weight="400" text-anchor="middle">12 V</text>
+<polyline points="1025,252 1025,284" fill="none" stroke="#8D482D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1025.00,284.00 1020.82,273.83 1029.18,273.83" fill="#8D482D"/>
+<text x="1060" y="274" fill="#8D482D" font-size="12.5" font-weight="400" text-anchor="middle">Regula</text>
+<text x="48" y="356" fill="#435C56" font-size="13" font-weight="400" text-anchor="start">Referencia GND común para alimentación y señales cableadas.</text>
+<rect x="32" y="390" width="1136" height="370" rx="11" fill="#FBFDFB" stroke="#CBDAD4" stroke-width="1.2"/>
+<text x="48" y="418" fill="#146853" font-size="14" font-weight="700" text-anchor="start">MEDICIÓN, CONTROL Y COMUNICACIÓN</text>
+<rect x="48" y="449" width="146" height="75" rx="8" fill="#F0F5F1" stroke="#146853" stroke-width="1.2"/>
+<text x="121.0" y="475" fill="#146853" font-size="17" font-weight="700" text-anchor="middle">Celda de carga</text>
+<text x="121.0" y="496" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Puente de galgas</text>
+<rect x="245" y="449" width="138" height="75" rx="8" fill="#F0F5F1" stroke="#146853" stroke-width="1.2"/>
+<text x="314.0" y="475" fill="#146853" font-size="17" font-weight="700" text-anchor="middle">HX711</text>
+<text x="314.0" y="496" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Acondiciona y</text>
+<text x="314.0" y="513" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">digitaliza el peso</text>
+<rect x="466" y="449" width="192" height="75" rx="8" fill="#F0F5F1" stroke="#146853" stroke-width="1.2"/>
+<text x="562.0" y="475" fill="#146853" font-size="17" font-weight="700" text-anchor="middle">ESP32-S3</text>
+<text x="562.0" y="496" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Coordina peso, luz</text>
+<text x="562.0" y="513" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">y captura</text>
+<rect x="758" y="449" width="159" height="75" rx="8" fill="#F0F5F1" stroke="#146853" stroke-width="1.2"/>
+<text x="837.5" y="475" fill="#146853" font-size="17" font-weight="700" text-anchor="middle">OLED I²C</text>
+<text x="837.5" y="496" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Peso y estado</text>
+<polyline points="194,486 245,486" fill="none" stroke="#146853" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="245.00,486.00 234.83,490.18 234.83,481.82" fill="#146853"/>
+<text x="219" y="474" fill="#146853" font-size="12.5" font-weight="400" text-anchor="middle">mV</text>
+<polyline points="383,486 466,486" fill="none" stroke="#146853" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="466.00,486.00 455.83,490.18 455.83,481.82" fill="#146853"/>
+<polygon points="383.00,486.00 393.17,481.82 393.17,490.18" fill="#146853"/>
+<text x="425" y="474" fill="#146853" font-size="12.5" font-weight="400" text-anchor="middle">DT / SCK</text>
+<polyline points="658,486 758,486" fill="none" stroke="#146853" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="758.00,486.00 747.83,490.18 747.83,481.82" fill="#146853"/>
+<text x="708" y="474" fill="#146853" font-size="12.5" font-weight="400" text-anchor="middle">SDA / SCL</text>
+<rect x="466" y="572" width="192" height="75" rx="8" fill="#EDF6FA" stroke="#237592" stroke-width="1.2"/>
+<text x="562.0" y="598" fill="#237592" font-size="17" font-weight="700" text-anchor="middle">ESP32-CAM</text>
+<text x="562.0" y="619" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Cámara cenital</text>
+<rect x="758" y="572" width="159" height="75" rx="8" fill="#EDF6FA" stroke="#237592" stroke-width="1.2"/>
+<text x="837.5" y="598" fill="#237592" font-size="17" font-weight="700" text-anchor="middle">PWA FoodScan</text>
+<text x="837.5" y="619" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Tara, escaneo</text>
+<text x="837.5" y="636" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">y resultados</text>
+<rect x="995" y="572" width="152" height="75" rx="8" fill="#EDF6FA" stroke="#237592" stroke-width="1.2"/>
+<text x="1071.0" y="598" fill="#237592" font-size="17" font-weight="700" text-anchor="middle">Análisis</text>
+<text x="1071.0" y="619" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Identificación</text>
+<text x="1071.0" y="636" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">y cálculo</text>
+<polyline points="562,524 562,572" fill="none" stroke="#237592" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="562.00,572.00 557.82,561.83 566.18,561.83" fill="#237592"/>
+<polygon points="562.00,524.00 566.18,534.17 557.82,534.17" fill="#237592"/>
+<text x="577" y="550" fill="#237592" font-size="12.5" font-weight="400" text-anchor="start">Wi-Fi · orden / JPEG</text>
+<polyline points="658,500 705,500 705,608 758,608" fill="none" stroke="#237592" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="758.00,608.00 747.83,612.18 747.83,603.82" fill="#237592"/>
+<polygon points="658.00,500.00 668.17,495.82 668.17,504.18" fill="#237592"/>
+<text x="716" y="532" fill="#237592" font-size="12.5" font-weight="400" text-anchor="start">Wi-Fi</text>
+<text x="716" y="551" fill="#237592" font-size="12.5" font-weight="400" text-anchor="start">Tara, JPEG y peso neto</text>
+<polyline points="917,608 995,608" fill="none" stroke="#237592" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="995.00,608.00 984.83,612.18 984.83,603.82" fill="#237592"/>
+<polygon points="917.00,608.00 927.17,603.82 927.17,612.18" fill="#237592"/>
+<text x="956" y="593" fill="#237592" font-size="12.5" font-weight="400" text-anchor="middle">Internet</text>
+<rect x="48" y="644" width="146" height="75" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="121.0" y="670" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">Tiras LED</text>
+<text x="121.0" y="691" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Iluminan el plato</text>
+<rect x="245" y="644" width="138" height="75" rx="8" fill="#FBF3ED" stroke="#8D482D" stroke-width="1.2"/>
+<text x="314.0" y="670" fill="#8D482D" font-size="17" font-weight="700" text-anchor="middle">MOSFET</text>
+<text x="314.0" y="691" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">Conmuta el</text>
+<text x="314.0" y="708" fill="#152E2A" font-size="13.4" font-weight="400" text-anchor="middle">retorno de 12 V</text>
+<polyline points="466,513 424,513 424,681 383,681" fill="none" stroke="#146853" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="383.00,681.00 393.17,676.82 393.17,685.18" fill="#146853"/>
+<text x="447" y="656" fill="#146853" font-size="12.5" font-weight="400" text-anchor="middle">PWM</text>
+<polyline points="194,681 245,681" fill="none" stroke="#8D482D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="245.00,681.00 234.83,685.18 234.83,676.82" fill="#8D482D"/>
+<text x="219" y="664" fill="#8D482D" font-size="11.6" font-weight="400" text-anchor="middle">Retorno</text>
+<text x="48" y="743" fill="#435C56" font-size="13.1" font-weight="400" text-anchor="start">Peso neto medido por la balanza. La foto permite identificar los alimentos y estimar el reparto de la masa.</text>
+<text x="46" y="791" fill="#152E2A" font-size="12.8" font-weight="700" text-anchor="start">Sustento técnico</text>
+<text x="46" y="814" fill="#435C56" font-size="12.6" font-weight="400" text-anchor="start">Firmware de pesaje y captura, arquitectura del módulo electrónico y alimentación de 5 V confirmada por el equipo.</text>
+</g>
+</svg>

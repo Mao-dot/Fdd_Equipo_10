@@ -1,5 +1,6 @@
 # Entregable 4 · FoodScan
 
-El informe técnico final en PDF está pendiente. El [Entregable 2 corregido](../Entregable%202/Informe_Entregable_2_Equipo10_Corregido_v2.pdf) sirve como base.
+El informe de Fundamentos de Diseño de la Universidad Peruana Cayetano Heredia reúne el desarrollo del Entregable 2 corregido y la documentación técnica del prototipo del Equipo 10.
 
-[Consultar los documentos generales de respaldo](DOCS_GENERALES/README.md).
+- [Informe técnico final en PDF](Informe_Final_Entregable_4_Equipo10_FoodScan.pdf)
+- [Documentos generales y archivos individuales](DOCS_GENERALES/)
