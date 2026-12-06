@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="525" viewBox="0 0 920 525" role="img" aria-labelledby="title desc">
+  <title id="title">Conexiones del ESP32 y el servomotor</title>
+  <desc id="desc">El GPIO 23 del ESP32 suministra la señal PWM al servo. El negativo de la fuente externa, el GND del ESP32 y el GND del servo están unidos. El positivo de la fuente va al V+ del servo.</desc>
+  <rect width="920" height="525" rx="24" fill="#f1f5f4"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="42" y="56" fill="#172a33" font-size="30" font-weight="700">ESP32 y servomotor de 270°</text>
+    <text x="43" y="84" fill="#38505a" font-size="16">Alimentación separada para el servo y tierra común.</text>
+
+    <g fill="#fff" stroke="#b4c8c4">
+      <rect x="42" y="115" width="270" height="152" rx="15"/>
+      <rect x="611" y="115" width="268" height="320" rx="15"/>
+      <rect x="42" y="297" width="270" height="138" rx="15"/>
+    </g>
+    <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M312 190H611" stroke="#23675c"/>
+      <path d="M312 233H611 M471 233V340 H312" stroke="#43545d"/>
+      <path d="M312 393H611" stroke="#a83d32"/>
+    </g>
+    <g fill="#23675c"><circle cx="312" cy="190" r="4"/><circle cx="611" cy="190" r="4"/></g>
+    <g fill="#43545d"><circle cx="312" cy="233" r="4"/><circle cx="611" cy="233" r="4"/><circle cx="312" cy="340" r="4"/><circle cx="471" cy="233" r="5"/></g>
+    <g fill="#a83d32"><circle cx="312" cy="393" r="4"/><circle cx="611" cy="393" r="4"/></g>
+    <g fill="#172a33" font-weight="700" font-size="21">
+      <text x="63" y="149">ESP32 DevKit V1</text>
+      <text x="632" y="149">Servomotor</text>
+      <text x="63" y="322">Fuente externa</text>
+    </g>
+    <g fill="#172a33" font-size="16">
+      <text x="63" y="195">D23 · GPIO 23</text>
+      <text x="63" y="238">GND</text>
+      <text x="63" y="345">Negativo (−)</text>
+      <text x="63" y="398">Positivo (+)</text>
+      <text x="632" y="195">Señal PWM</text>
+      <text x="632" y="238">GND</text>
+      <text x="632" y="398">V+ del motor</text>
+    </g>
+    <g fill="#38505a" font-size="14">
+      <text x="63" y="178">USB alimenta la placa</text>
+      <text x="356" y="175">PWM · 50 Hz</text>
+      <text x="481" y="257">GND común</text>
+      <text x="331" y="381">Voltaje según el servo</text>
+      <text x="43" y="471">Identifica señal, GND y V+ con la ficha de tu unidad antes de alimentar el motor.</text>
+      <text x="43" y="494">El positivo de la fuente externa se conecta al servo. El ESP32 se alimenta por USB.</text>
+    </g>
+  </g>
+</svg>

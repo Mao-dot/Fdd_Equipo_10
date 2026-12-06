@@ -18,6 +18,7 @@ __pycache__/
 build/
 dist/
 outputs/
+/output/
 tmp/
 
 # Archivos locales de clase (no subir a GitHub)
@@ -25,7 +26,11 @@ Archivos en clase, no github/
 
 # Archivos de Codex
 .codex*
+/.agents/
+/skills-lock.json
+/debug.log
 
 # Proyecto independiente de FoodScan y planificación local
 /FoodScan/
 /componentes.md
+/FoodScan_etapas_para_comercializacion.txt

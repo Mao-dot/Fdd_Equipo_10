@@ -1,24 +1,14 @@
-# Proyecto
+# Proyecto FoodScan
 
-Esta carpeta contendrá todos los archivos necesarios para comprender y reproducir la solución desarrollada por el equipo.
+| Módulo | Contenido |
+| --- | --- |
+| [Electrónico](Módulo%20Electrónico/README.md) | Conexiones del prototipo, esquemas EasyEDA y listas de materiales. |
+| [Mecánico](Módulo%20Mecánico/README.md) | Ensamble 3D, planos, archivos de fabricación y revisiones. |
+| [Software](Módulo%20Software/README.md) | Aplicación web y firmware de pesaje y captura. |
 
-## Entregable 3
+## Revisiones técnicas
 
-- [Entrega final de FoodScan](../Fundamentos%20de%20diseño/Entregables/Entregable_03.md).
-- [Esquemático vigente v6](MóduloElectrónico/EasyEDA/FoodScan_Esquematico_v6.eprj2) y [lista de componentes importada de rediseño](MóduloElectrónico/BOM.md).
-- [Bocetos](../Fundamentos%20de%20diseño/Entregables/Entregable_03/Bocetos/) y [modelo 3D y planos](../Fundamentos%20de%20diseño/Entregables/Entregable_03/Modelado_3D/).
-
-La [entrega del Taller 11](../Fundamentos%20de%20diseño/Talleres/Taller_11.md) y la [especificación S11](Especificacion_S11.md) corresponden a etapas anteriores.
-
-## Módulos
-
-- [`MóduloSoftware/`](MóduloSoftware/): código fuente, dependencias e instrucciones de ejecución.
-- [`MóduloMecánico/`](MóduloMecánico/): modelos 3D, planos y parámetros de fabricación.
-- [`MóduloElectrónico/`](MóduloElectrónico/): esquemas, lista de componentes, PCB y archivos de fabricación.
-
-Cada módulo debe explicar en su README:
-
-1. Qué función cumple dentro del proyecto.
-2. Qué herramientas o versiones se utilizaron.
-3. Cómo abrir, fabricar, ejecutar o verificar sus archivos.
-4. Cómo se conecta con los otros módulos.
+- [Revisión del 2 de diciembre](Revision_entrega_2026-12-02.md)
+- [Revisión de componentes del 4 de noviembre](Revision_componentes_2026-11-04.md)
+- [Especificación del Taller 11](Especificacion_S11.md)
+- [Entregable 4](../Fundamentos%20de%20diseño/Entregables/Entregable%204/README.md)

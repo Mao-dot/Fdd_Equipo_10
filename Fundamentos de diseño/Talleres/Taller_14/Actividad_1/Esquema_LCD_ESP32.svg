@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="610" viewBox="0 0 920 610" role="img" aria-labelledby="title desc">
+  <title id="title">Conexiones del ESP32 DevKit V1 al LCD 1602</title>
+  <desc id="desc">La alimentación y los GPIO 23, 22, 21, 19, 18 y 17 del ESP32 conectan al LCD paralelo. Los pines 1, 3 y 5 del LCD comparten tierra. Los pines 7 a 10, 15 y 16 quedan abiertos en el montaje base.</desc>
+  <rect width="920" height="610" rx="24" fill="#f2f5f6"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="44" y="55" font-size="29" font-weight="700" fill="#162c35">ESP32 y LCD 1602 · Cableado de 4 bits</text>
+    <text x="45" y="85" font-size="16" fill="#3d535d">Conecta el ESP32 por USB. V0 a GND fija el contraste.</text>
+    <rect x="44" y="113" width="245" height="379" rx="15" fill="#fff" stroke="#b7c9cd"/>
+    <rect x="565" y="113" width="311" height="379" rx="15" fill="#fff" stroke="#b7c9cd"/>
+    <text x="66" y="149" fill="#162c35" font-size="21" font-weight="700">ESP32 DevKit V1</text>
+    <text x="587" y="149" fill="#162c35" font-size="21" font-weight="700">LCD 1602 paralelo</text>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path d="M289 180H565" stroke="#a13d32"/>
+      <path d="M289 233H565 M449 206V260 M449 206H565 M449 260H565" stroke="#46545c"/>
+      <path d="M289 289H565 M289 322H565 M289 355H565 M289 388H565 M289 421H565 M289 454H565" stroke="#21685c"/>
+    </g>
+    <g fill="#46545c">
+      <circle cx="449" cy="233" r="5"/>
+      <circle cx="289" cy="233" r="4"/>
+      <circle cx="565" cy="206" r="4"/>
+      <circle cx="565" cy="233" r="4"/>
+      <circle cx="565" cy="260" r="4"/>
+    </g>
+    <g fill="#a13d32">
+      <circle cx="289" cy="180" r="4"/>
+      <circle cx="565" cy="180" r="4"/>
+    </g>
+    <g fill="#21685c">
+      <circle cx="289" cy="289" r="4"/><circle cx="565" cy="289" r="4"/>
+      <circle cx="289" cy="322" r="4"/><circle cx="565" cy="322" r="4"/>
+      <circle cx="289" cy="355" r="4"/><circle cx="565" cy="355" r="4"/>
+      <circle cx="289" cy="388" r="4"/><circle cx="565" cy="388" r="4"/>
+      <circle cx="289" cy="421" r="4"/><circle cx="565" cy="421" r="4"/>
+      <circle cx="289" cy="454" r="4"/><circle cx="565" cy="454" r="4"/>
+    </g>
+    <g font-size="16" fill="#162c35">
+      <text x="66" y="185">5 V medidos en VIN/5V</text>
+      <text x="66" y="238">GND común</text>
+      <text x="66" y="294">GPIO 23</text>
+      <text x="66" y="327">GPIO 22</text>
+      <text x="66" y="360">GPIO 21</text>
+      <text x="66" y="393">GPIO 19</text>
+      <text x="66" y="426">GPIO 18</text>
+      <text x="66" y="459">GPIO 17</text>
+      <text x="587" y="185">2 · VDD</text>
+      <text x="587" y="211">1 · VSS</text>
+      <text x="587" y="238">3 · V0 / VEE</text>
+      <text x="587" y="265">5 · R/W</text>
+      <text x="587" y="294">4 · RS</text>
+      <text x="587" y="327">6 · E</text>
+      <text x="587" y="360">11 · D4</text>
+      <text x="587" y="393">12 · D5</text>
+      <text x="587" y="426">13 · D6</text>
+      <text x="587" y="459">14 · D7</text>
+    </g>
+    <g font-size="15" fill="#3d535d">
+      <text x="45" y="528"><tspan font-weight="700">Pines libres en el LCD</tspan><tspan dx="12">7–10 (D0–D3) y 15–16 (A/K).</tspan></text>
+      <text x="45" y="555"><tspan font-weight="700">Luz de fondo</tspan><tspan dx="12">A a 5 V y K a GND solo si el módulo admite 5 V directos en A/K</tspan></text>
+      <text x="45" y="578">y ya incorpora limitación de corriente.</text>
+    </g>
+  </g>
+</svg>

@@ -1,17 +1,17 @@
 # Recursos
 
-Esta carpeta contiene los materiales compartidos por la documentación del repositorio.
+Antecedentes y materiales de consulta del proyecto FoodScan.
 
-## Imágenes
+| Recurso | Contenido |
+| --- | --- |
+| [Artículos científicos](Artículos%20científicos/) | Estudios sobre reconocimiento de alimentos y estimación de porciones. |
+| [Normas](Normas/) | Referencias técnicas citadas en el diseño. |
+| [Patentes](Patentes/) | Antecedentes de sistemas de pesaje y seguimiento nutricional. |
+| [Productos comerciales](Productos%20comerciales/) | Comparación de balanzas y aplicaciones de registro alimentario. |
+| [Tesis de apoyo](Tesis%20de%20apoyo/) | Investigaciones sobre estimación de porciones, registro alimentario y pesaje directo. |
+| [Imágenes](Imágenes/) | Fotografías del equipo, ODS y material gráfico de los talleres. |
 
-- `Imágenes/equipo.jpg`: fotografía grupal usada en el README principal.
-- `Imágenes/Integrantes/`: retratos cuadrados optimizados para la tabla de integrantes.
-- `Imágenes/Integrantes/Originales/`: fotografías originales, conservadas para futuras ediciones.
-- `Imágenes/ODS/`: insignias de los ODS seleccionados por el equipo.
+## Hojas de trabajo
 
-Usar nombres breves, descriptivos y sin datos temporales de la cámara. Antes de agregar una imagen nueva, comprobar que el equipo tenga permiso para publicarla.
-
-## Archivos
-
-- [`Archivos/Taller_04_LE.xlsx`](Archivos/Taller_04_LE.xlsx): lista de exigencias del proyecto.
-- [`Archivos/Taller_05_Mediciones.xlsx`](Archivos/Taller_05_Mediciones.xlsx): registro de mediciones y cálculo de errores.
+- [Lista de exigencias del Taller 04](Archivos/Taller_04_LE.xlsx)
+- [Registro de mediciones del Taller 05](Archivos/Taller_05_Mediciones.xlsx)
